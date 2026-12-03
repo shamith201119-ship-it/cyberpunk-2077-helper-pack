@@ -179,7 +179,7 @@ instead of running an old one.
 
 ---
 
-*cyberpunk-2077-helper-pack · Updated 2026-12-02 · Shared under the MIT License*
+*cyberpunk-2077-helper-pack · Updated 2026-12-03 · Shared under the MIT License*
 
 
-Updated 2026-12-02.
+Updated 2026-12-03.
